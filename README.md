@@ -11,7 +11,7 @@
 > 
 
 ```bibtex
-@inproceedings{liu2025sparsemvc,
+@inproceedings{mengzstar2025sparsemvc,
   title={Sparsemvc: Probing cross-view sparsity variations for multi-view clustering},
   author={Liu, Ruimeng and Zou, Xin and Tang, Chang and Zheng, Xiao and Hu, Xingchen and Sun, Kun and Liu, Xinwang},
   booktitle={Advances in Neural Information Processing Systems},
