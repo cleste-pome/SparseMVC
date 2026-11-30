@@ -113,9 +113,13 @@ Multi-View Clustering Code Framework
 
 ### 3.1 Simple and seamless data loading
 
+---
+
 Simply package the dataset in .mat format and place it in the "datasets" folder to enable one-click training for all datasets, regardless of the number of views.
 
 ### 3.2 Data processing
+
+---
 
 ```python
 # 选取noise ratio比例的样本，随机(1到view-1)个视图做添加高斯噪声处理 (Select samples with a noise ratio, and randomly apply Gaussian noise processing to (1 to view-1) views)
@@ -130,6 +134,8 @@ parser.add_argument('--sparsity_ratio', type=float, default=0.0)
 
 ### 3.3 Hype parameters
 
+---
+
 ```python
 parser.add_argument('--batch_size', default=256, type=int)
 parser.add_argument("--learning_rate", default=0.0003)
@@ -143,6 +149,8 @@ parser.add_argument("--weight_decay", default=0.0)
 ```
 
 ### 3.4 📈Visualization of the training process and automatic data storage
+
+---
 
 The system automatically saves 
 
