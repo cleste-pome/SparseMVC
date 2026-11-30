@@ -1,7 +1,5 @@
 ## **[NeurIPS 2025 ✨Spotlight]**  **SparseMVC: Probing Cross-view Sparsity Variations for Multi-view Clustering** 🚀
 
-## 🔗 Citation
-
 > **SparseMVC: Probing Cross-view Sparsity Variations for Multi-view Clustering**
 > 📚[Paper](https://openreview.net/pdf?id=cvJvk6oYfC) 🌐[NeurIPS](https://neurips.cc/virtual/2025/loc/san-diego/poster/117045)
 >
@@ -9,6 +7,8 @@
 >
 > More details can be found in the 🎞️[slides](https://github.com/cleste-pome/SparseMVC/releases/download/Materials/SparseMVC_PPT2PDF.pdf) and 📰[poster](https://github.com/cleste-pome/SparseMVC/releases/download/Materials/SparseMVC_Poster.png).
 > 
+
+## 🔗 Citation
 
 ```bibtex
 @inproceedings{mengzstar2025sparsemvc,
