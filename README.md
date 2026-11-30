@@ -29,11 +29,11 @@ Just getting started, to be continued.
 
 > [**Towards Robust Multi-View Clustering via Early-to-late Manifold Consistency Calibration**](https://github.com/cleste-pome/MASA)<br>
 > Ruimeng Liu, Chang Tang, Bo Wang, Zhenglai Li, Lianbo Guo, Xinwang Liu<br>
-> [![Journal](http://img.shields.io/badge/TPAMI-2026-5E7D63.svg)](https://doi.org/10.1109/TPAMI.2026.3752509) [![github](https://img.shields.io/badge/-Github-black?logo=github)](https://github.com/cleste-pome/MASA)
+> [![Journal](https://img.shields.io/badge/TPAMI-2026-B7C4B0.svg)](https://doi.org/10.1109/TPAMI.2026.3752509) [![github](https://img.shields.io/badge/-GitHub-black?logo=github)](https://github.com/cleste-pome/MASA)
 
-> [**Learning Disentangled Representations for Generalized Multi-view Clustering**](https://github.com/cleste-pome/GMAE)<br>
+> [**Learning Disentangled Representations for Generalized Multi-view Clustering**](https://github.com/obananas/GMAE)<br>
 > Xin Zou, Ruimeng Liu, Chang Tang, Zhenglai Li, Xinwang Liu, Kunlun He, Wanqing Li<br>
-> [![Journal](http://img.shields.io/badge/TPAMI-2026-A8792F.svg)](https://doi.org/10.1109/TPAMI.2026.3687339) [![github](https://img.shields.io/badge/-Github-black?logo=github)](https://github.com/cleste-pome/GMAE)
+> [![Journal](https://img.shields.io/badge/TPAMI-2026-D9C28A.svg)](https://doi.org/10.1109/TPAMI.2026.3687339) [![github](https://img.shields.io/badge/-GitHub-black?logo=github)](https://github.com/cleste-pome/GMAE)
 
 </p></details>
 
