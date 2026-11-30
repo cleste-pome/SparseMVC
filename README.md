@@ -47,6 +47,8 @@ ps. I've added detailed Chinese comments to all the core code. To my fellow Chin
 
 ## 1.📑Introduction
 
+---
+
 <p align="center">
   <img src="images/SparseMVC_logo_new.png" alt="SparseMVC" width="90%">
 </p>
